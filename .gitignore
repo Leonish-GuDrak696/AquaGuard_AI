@@ -1,0 +1,62 @@
+﻿# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python environments and generated files
+.venv/
+.venv_original/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Backups and incomplete outputs
+*.bak
+*.partial
+*.tmp
+analytics_grouping_inspection.txt
+project_inventory.txt
+
+# Original source PDFs
+data/raw/*.pdf
+
+# Recovery and duplicate processing outputs
+data/processed/recovery_batches/
+data/processed/recovery_backup_*/
+data/processed/normalized/
+data/processed/pre_monsoon_validation_stage/
+data/processed/*page_audit.csv
+
+# Intermediate visual inspection files
+data/processed/*crop.png
+data/processed/*review_images/
+
+# Non-runtime location-level analytics
+data/analytics/*location_trends.csv
+
+# Candidate dictionary used during development
+data/reference/location_dictionary_candidates.csv
+
+# Additional development artifacts
+*.backup
+*.backup*
+*.bak*
+*.partial
+
+# Recovery and manual review directories
+data/processed/*recovery_batches/
+data/processed/*validation_stage/
+data/processed/*review_pages/
+data/processed/manual_coordinate_review/
+
+# Intermediate local-site investigation outputs
+data/analytics/*candidate*
+data/analytics/*observations.csv

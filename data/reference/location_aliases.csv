@@ -1,0 +1,6 @@
+﻿level,raw_name,canonical_name,status,reason
+state,Jammu & Kashmir,Jammu and Kashmir,approved,Equivalent spelling
+state,Jammu And Kashmir,Jammu and Kashmir,approved,Capitalization variant
+state,The Dadra And Nagar HavelDi,The Dadra And Nagar Haveli,review_required,Observed PDF column-boundary contamination. Canonical target requires contextual geographic verification.
+district,RAIBARELI,Rae Bareli,approved,Spelling variant; Uttar Pradesh reference target verified
+district,BARABANKI,Bara Banki,approved,Spelling variant; Uttar Pradesh reference target verified

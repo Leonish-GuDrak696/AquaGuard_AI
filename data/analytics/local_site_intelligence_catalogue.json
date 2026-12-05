@@ -1,0 +1,141 @@
+{
+  "catalogue_name": "AquaGuard AI Local Historical Groundwater Intelligence",
+  "catalogue_version": "1.0",
+  "geographic_scope": "Targeted local investigations within a national India platform",
+  "measurement_interpretation": "Positive slope means groundwater depth below ground level is increasing (deepening); negative slope means it is decreasing (shallowing).",
+  "methodology": {
+    "annual_value": "Median groundwater level for each year and season",
+    "trend_methods": [
+      "Ordinary Least Squares",
+      "Theil-Sen"
+    ],
+    "minimum_annual_observations": 8,
+    "minimum_observation_span_years": 10,
+    "minimum_annual_coverage": 0.5,
+    "maximum_internal_missing_year_gap": 5,
+    "slope_direction_tolerance_m_per_year": 0.01,
+    "screening_note": "Engineering evidence screen, not an official groundwater classification or regulatory threshold."
+  },
+  "sites": [
+    {
+      "site_id": "MURADNAGAR-28.84722-77.57500",
+      "block": "Muradnagar",
+      "district": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "latitude": 28.84722,
+      "longitude": 77.575,
+      "total_observations": 45,
+      "evidence_status": "preliminary_validated_three_season_site_trend",
+      "interpretation": "All three seasonal series show groundwater-level deepening. This is a monitoring-site result, not a block-wide conclusion.",
+      "seasons": [
+        {
+          "season": "January",
+          "annual_observations": 14,
+          "first_year": 2009,
+          "last_year": 2023,
+          "annual_coverage": 0.9333333333333333,
+          "maximum_missing_year_gap": 1,
+          "ols_slope_m_per_year": 0.2206,
+          "theil_sen_slope_m_per_year": 0.2,
+          "direction": "deepening",
+          "quality_screen": "pass"
+        },
+        {
+          "season": "Pre-monsoon",
+          "annual_observations": 16,
+          "first_year": 2008,
+          "last_year": 2024,
+          "annual_coverage": 0.9411764705882353,
+          "maximum_missing_year_gap": 1,
+          "ols_slope_m_per_year": 0.1532,
+          "theil_sen_slope_m_per_year": 0.1652,
+          "direction": "deepening",
+          "quality_screen": "pass"
+        },
+        {
+          "season": "August",
+          "annual_observations": 15,
+          "first_year": 2008,
+          "last_year": 2024,
+          "annual_coverage": 0.8823529411764706,
+          "maximum_missing_year_gap": 2,
+          "ols_slope_m_per_year": 0.1287,
+          "theil_sen_slope_m_per_year": 0.1286,
+          "direction": "deepening",
+          "quality_screen": "pass"
+        }
+      ],
+      "source_observation_file": "data/analytics/muradnagar_local_observations.csv",
+      "source_audit_file": "data/analytics/muradnagar_local_audit.json",
+      "source_period": "1994-2024 historical seasonal datasets",
+      "latest_snapshot_match": false,
+      "limitations": [
+        "Only one monitoring coordinate is represented by this result.",
+        "Do not generalize to all of Muradnagar block or Ghaziabad district.",
+        "No matching Muradnagar observation was found in the January 2026 snapshot.",
+        "Historical trend is not a forecast or a verified current trend."
+      ]
+    },
+    {
+      "site_id": "LONI-28.70000-77.36667",
+      "block": "Loni",
+      "district": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "latitude": 28.7,
+      "longitude": 77.36667,
+      "total_observations": 34,
+      "evidence_status": "preliminary_validated_three_season_site_trend",
+      "interpretation": "All three seasonal series show historical groundwater-level deepening. The record ends around 2005 and does not establish present-day conditions.",
+      "seasons": [
+        {
+          "season": "January",
+          "annual_observations": 11,
+          "first_year": 1994,
+          "last_year": 2005,
+          "annual_coverage": 0.9166666666666666,
+          "maximum_missing_year_gap": 1,
+          "ols_slope_m_per_year": 0.360673,
+          "theil_sen_slope_m_per_year": 0.385714,
+          "direction": "deepening",
+          "quality_screen": "pass"
+        },
+        {
+          "season": "Pre-monsoon",
+          "annual_observations": 11,
+          "first_year": 1994,
+          "last_year": 2004,
+          "annual_coverage": 1.0,
+          "maximum_missing_year_gap": 0,
+          "ols_slope_m_per_year": 0.376455,
+          "theil_sen_slope_m_per_year": 0.38,
+          "direction": "deepening",
+          "quality_screen": "pass"
+        },
+        {
+          "season": "August",
+          "annual_observations": 12,
+          "first_year": 1994,
+          "last_year": 2005,
+          "annual_coverage": 1.0,
+          "maximum_missing_year_gap": 0,
+          "ols_slope_m_per_year": 0.635664,
+          "theil_sen_slope_m_per_year": 0.658333,
+          "direction": "deepening",
+          "quality_screen": "pass"
+        }
+      ],
+      "source_observation_file": "data/analytics/ncr_local_candidate_observations.csv",
+      "source_audit_file": "data/analytics/ncr_local_site_trend_audit.json",
+      "source_period": "1994-2005 historical seasonal observations",
+      "latest_snapshot_match": false,
+      "limitations": [
+        "Only one monitoring coordinate is represented by this result.",
+        "Do not generalize to all of Loni block or Ghaziabad district.",
+        "The historical record ends around 2005.",
+        "No January 2026 snapshot match was found for this candidate.",
+        "Historical trend is not a forecast or a verified current trend."
+      ]
+    }
+  ],
+  "excluded_candidate_policy": "Other investigated sites remain in the observation archive. They are not promoted to the confident local trend layer unless all three seasons independently pass the evidence screen and agree."
+}

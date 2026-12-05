@@ -1,0 +1,30 @@
+{
+  "generated_at_utc": "2026-12-05T12:10:27.540158+00:00",
+  "source_eligible_file": "data\\analytics\\district_three_season_eligible.csv",
+  "source_audit_file": "data\\analytics\\district_three_season_audit.csv",
+  "eligible_district_rows": 167,
+  "eligible_state_or_ut_count": 18,
+  "duplicate_eligible_identities": 0,
+  "uttar_pradesh_eligible_districts": 22,
+  "delhi_eligible_districts": 7,
+  "audit_file_rows": 763,
+  "audit_file_columns": [
+    "august_detail",
+    "august_direction",
+    "district",
+    "district_location_id",
+    "district_resolution_status",
+    "eligibility",
+    "exclusion_reasons",
+    "january_detail",
+    "january_direction",
+    "pre_monsoon_detail",
+    "pre_monsoon_direction",
+    "state",
+    "state_location_id",
+    "state_resolution_status"
+  ],
+  "eligibility_rule": "Current conservative three-season shortlist. Requires resolved geographic identity, all three seasonal records, historical quality-screen passage, consistent direction, and no material OLS/Theil-Sen directional conflict.",
+  "navigation_policy": "Show only states/UTs represented in the eligible district index for the confident historical trend layer. Retain excluded observations in source storage; do not interpret exclusion as absence of groundwater stress.",
+  "audit_status_field_counts": {}
+}
